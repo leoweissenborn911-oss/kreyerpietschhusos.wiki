@@ -1,4 +1,4 @@
-1. Jonathan knallt seine Stievschwester.
+1. Jonathan knallt seine Cousine.
 
 2.Kotzschrei
 
